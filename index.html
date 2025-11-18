@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Studio AI - Teks ke Suara / Gambar / Video</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<div class="container">
+
+  <header class="card header">
+    <h1>🎬 Studio AI Indonesia</h1>
+    <p>Aplikasi serba-ada: Teks → Suara, Gambar, dan Video. 100% berjalan di browser.</p>
+  </header>
+
+  <section class="card">
+    <label>Teks / Naskah:</label>
+    <textarea id="prompt" rows="6" placeholder="Masukkan teks di sini..."></textarea>
+
+    <div class="row">
+      <button id="ttsBtn">🔊 Baca Teks</button>
+      <button id="genImgBtn">🖼️ Buat Gambar</button>
+      <button id="genVideoBtn">🎞️ Buat Video</button>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <div class="thumbs" id="thumbs"></div>
+  </section>
+
+  <section class="card">
+    <h3>Pengaturan Video</h3>
+
+    <label>Jumlah frame gambar:</label>
+    <input id="numFrames" value="5" type="number" min="1" />
+
+    <label>Durasi per frame (detik):</label>
+    <input id="frameDuration" value="2" type="number" min="1" />
+  </section>
+
+  <footer>
+    <p>Versi GitHub Pages — bebas digunakan. Untuk gambar HD, hubungkan ke model Web Stable Diffusion.</p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
